@@ -1,0 +1,25 @@
+name: zenodo-relay
+on:
+  push:
+    branches: [zenodo-relay]
+  workflow_dispatch:
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: download zenodo files
+        run: |
+          set -e
+          mkdir -p out
+          base="https://zenodo.org/api/records/22098834/files"
+          for f in raw_images_helium_data.zip raw_images_neon_data.zip Helium_data_streaking_raw_data.mp4 Neon_data_streaking_raw_data.mp4; do
+            curl -sL --retry 5 -o "out/$f" "$base/$f/content" &
+          done
+          wait
+          ls -la out
+          sha256sum out/*
+      - name: upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: zenodo-22098834
+          path: out/
