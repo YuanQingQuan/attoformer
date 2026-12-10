@@ -1,0 +1,17 @@
+helium s0 fixedH: holdout 0.4155 train 0.4166 11s
+helium s0 irf: holdout 0.3931 train 0.3943 12s
+helium s0 irf+dipole: holdout 0.3872 train 0.3885 13s
+helium s1 fixedH: holdout 0.4155 train 0.4166 11s
+helium s1 irf: holdout 0.3931 train 0.3943 14s
+helium s1 irf+dipole: holdout 0.3872 train 0.3885 15s
+helium s2 fixedH: holdout 0.4155 train 0.4166 13s
+helium s2 irf: holdout 0.3931 train 0.3943 16s
+helium s2 irf+dipole: holdout 0.3872 train 0.3885 20s
+neon s0 fixedH: holdout 0.4552 train 0.4551 15s
+neon s0 irf: holdout 0.4466 train 0.4467 11s
+neon s0 irf+dipole: holdout 0.4460 train 0.4460 11s
+neon s1 fixedH: holdout 0.4552 train 0.4551 10s
+neon s1 irf: holdout 0.4466 train 0.4467 10s
+neon s1 irf+dipole: holdout 0.4460 train 0.4460 11s
+neon s2 fixedH: holdout 0.4552 train 0.4551 10s
+neon s2 irf: holdout 0.4466 train 0.4467 11s

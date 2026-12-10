@@ -1,0 +1,5 @@
+lam=5: fast cosim 0.9577±0.0394 @30.73ms | ttpp15 cosim 0.3605±0.0302 @168.1ms
+lam=10: fast cosim 0.9415±0.0546 @14.80ms | ttpp15 cosim 0.3853±0.0555 @123.2ms
+lam=20: fast cosim 0.9482±0.0416 @14.31ms | ttpp15 cosim 0.3633±0.0448 @121.6ms
+lam=100: fast cosim 0.9659±0.0137 @13.81ms | ttpp15 cosim 0.3540±0.0332 @116.8ms
+done

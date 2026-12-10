@@ -1,0 +1,6 @@
+lam5 steps3000 trace0: cs 0.1121 time 17s loss 7.97e-05
+lam5 steps3000 trace1: cs 0.3697 time 17s loss 2.14e-04
+lam5 steps3000 trace2: cs 0.4665 time 16s loss 4.23e-05
+lam5 steps6000 trace0: cs 0.3301 time 36s loss 1.08e-04
+lam5 steps6000 trace1: cs 0.2565 time 32s loss 4.12e-04
+lam5 steps6000 trace2: cs 0.0485 time 34s loss 1.62e-04

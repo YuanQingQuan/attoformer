@@ -1,0 +1,16 @@
+generating pools...
+params: 3.10M
+ep 0 loss 6.5632 val_cosim 0.4931
+ep 10 loss 0.8720 val_cosim 0.5255
+ep 20 loss 0.8699 val_cosim 0.5313
+ep 30 loss 0.8708 val_cosim 0.5268
+ep 40 loss 0.8708 val_cosim 0.5124
+ep 50 loss 0.8678 val_cosim 0.5257
+ep 60 loss 0.8687 val_cosim 0.5305
+ep 70 loss 0.8680 val_cosim 0.5337
+ep 80 loss 0.8660 val_cosim 0.5329
+ep 90 loss 0.8675 val_cosim 0.5330
+ep 100 loss 0.8657 val_cosim 0.5331
+ep 110 loss 0.8654 val_cosim 0.5347
+ep 119 loss 0.8652 val_cosim 0.5350
+walltime 9.3 min

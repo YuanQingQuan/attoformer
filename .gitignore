@@ -1,0 +1,5 @@
+*.pyc
+__pycache__/
+runs/*.pt
+data/zenodo/*.zip
+data/cookiesimslim/

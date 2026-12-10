@@ -1,0 +1,8 @@
+generating pool...
+params: 17.001728 M
+ep 0 loss 1.1622 val_cosim 0.7356
+ep 10 loss 1.1167 val_cosim 0.9247
+ep 20 loss 1.1209 val_cosim 0.9760
+ep 30 loss 1.1418 val_cosim 0.9760
+ep 39 loss 1.1212 val_cosim 0.9675
+latency 1.59 ms/trace

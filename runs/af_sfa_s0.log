@@ -1,0 +1,17 @@
+device=cuda
+generating pools...
+params: 3.02M
+ep 0 loss 4.3651 val_cosim 0.6922
+ep 10 loss -2.4111 val_cosim 0.8843
+ep 20 loss -2.3907 val_cosim 0.8874
+ep 30 loss -2.4581 val_cosim 0.9074
+ep 40 loss -2.4168 val_cosim 0.9185
+ep 50 loss -2.4808 val_cosim 0.9035
+ep 60 loss -2.4518 val_cosim 0.9455
+ep 70 loss -2.5090 val_cosim 0.9379
+ep 80 loss -2.4606 val_cosim 0.9276
+ep 90 loss -2.5512 val_cosim 0.9431
+ep 100 loss -2.5426 val_cosim 0.9491
+ep 110 loss -2.5114 val_cosim 0.9437
+ep 119 loss -2.4664 val_cosim 0.9426
+total walltime 6.2 min

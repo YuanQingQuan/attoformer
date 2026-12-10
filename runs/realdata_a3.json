@@ -1,0 +1,146 @@
+[
+  {
+    "gas": "helium",
+    "seed": 0,
+    "method": "fixedH",
+    "vrms": 0.4364834129810333,
+    "train_rms": 0.4370163679122925,
+    "walltime_s": 10.86381196975708
+  },
+  {
+    "gas": "helium",
+    "seed": 0,
+    "method": "irf",
+    "vrms": 0.4014205038547516,
+    "train_rms": 0.4021371006965637,
+    "walltime_s": 11.551280498504639
+  },
+  {
+    "gas": "helium",
+    "seed": 0,
+    "method": "irf+dipole",
+    "vrms": 0.3905697464942932,
+    "train_rms": 0.39151236414909363,
+    "walltime_s": 12.43449068069458
+  },
+  {
+    "gas": "helium",
+    "seed": 1,
+    "method": "fixedH",
+    "vrms": 0.4364834129810333,
+    "train_rms": 0.4370163679122925,
+    "walltime_s": 10.947344303131104
+  },
+  {
+    "gas": "helium",
+    "seed": 1,
+    "method": "irf",
+    "vrms": 0.4014205038547516,
+    "train_rms": 0.4021371006965637,
+    "walltime_s": 11.876139640808105
+  },
+  {
+    "gas": "helium",
+    "seed": 1,
+    "method": "irf+dipole",
+    "vrms": 0.3905697464942932,
+    "train_rms": 0.39151236414909363,
+    "walltime_s": 13.822721481323242
+  },
+  {
+    "gas": "helium",
+    "seed": 2,
+    "method": "fixedH",
+    "vrms": 0.4364834129810333,
+    "train_rms": 0.4370163679122925,
+    "walltime_s": 10.583313465118408
+  },
+  {
+    "gas": "helium",
+    "seed": 2,
+    "method": "irf",
+    "vrms": 0.4014205038547516,
+    "train_rms": 0.4021371006965637,
+    "walltime_s": 11.798552513122559
+  },
+  {
+    "gas": "helium",
+    "seed": 2,
+    "method": "irf+dipole",
+    "vrms": 0.3905697464942932,
+    "train_rms": 0.39151236414909363,
+    "walltime_s": 12.696409463882446
+  },
+  {
+    "gas": "neon",
+    "seed": 0,
+    "method": "fixedH",
+    "vrms": 0.49096667766571045,
+    "train_rms": 0.489806205034256,
+    "walltime_s": 10.836119651794434
+  },
+  {
+    "gas": "neon",
+    "seed": 0,
+    "method": "irf",
+    "vrms": 0.4747943580150604,
+    "train_rms": 0.47396719455718994,
+    "walltime_s": 11.592185020446777
+  },
+  {
+    "gas": "neon",
+    "seed": 0,
+    "method": "irf+dipole",
+    "vrms": 0.46549686789512634,
+    "train_rms": 0.4649185240268707,
+    "walltime_s": 12.702852964401245
+  },
+  {
+    "gas": "neon",
+    "seed": 1,
+    "method": "fixedH",
+    "vrms": 0.49096667766571045,
+    "train_rms": 0.489806205034256,
+    "walltime_s": 10.876132726669312
+  },
+  {
+    "gas": "neon",
+    "seed": 1,
+    "method": "irf",
+    "vrms": 0.4747943580150604,
+    "train_rms": 0.47396719455718994,
+    "walltime_s": 11.765066862106323
+  },
+  {
+    "gas": "neon",
+    "seed": 1,
+    "method": "irf+dipole",
+    "vrms": 0.46549686789512634,
+    "train_rms": 0.4649185240268707,
+    "walltime_s": 13.45237946510315
+  },
+  {
+    "gas": "neon",
+    "seed": 2,
+    "method": "fixedH",
+    "vrms": 0.49096667766571045,
+    "train_rms": 0.489806205034256,
+    "walltime_s": 11.142751455307007
+  },
+  {
+    "gas": "neon",
+    "seed": 2,
+    "method": "irf",
+    "vrms": 0.4747943580150604,
+    "train_rms": 0.47396719455718994,
+    "walltime_s": 11.972499370574951
+  },
+  {
+    "gas": "neon",
+    "seed": 2,
+    "method": "irf+dipole",
+    "vrms": 0.46549686789512634,
+    "train_rms": 0.4649185240268707,
+    "walltime_s": 12.451597929000854
+  }
+]

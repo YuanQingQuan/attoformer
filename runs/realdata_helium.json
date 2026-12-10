@@ -1,0 +1,74 @@
+[
+  {
+    "gas": "helium",
+    "seed": 0,
+    "method": "ssd_fixedH",
+    "vrms": 0.9527153372764587,
+    "walltime": 1.6267540454864502,
+    "sigma_E": 0.0
+  },
+  {
+    "gas": "helium",
+    "seed": 0,
+    "method": "irf_only",
+    "vrms": 0.23426485061645508,
+    "walltime": 1.5010080337524414,
+    "sigma_E": 0.3217918574810028
+  },
+  {
+    "gas": "helium",
+    "seed": 0,
+    "method": "irf+dipole",
+    "vrms": 0.18872441351413727,
+    "walltime": 1.6186158657073975,
+    "sigma_E": 0.31895512342453003
+  },
+  {
+    "gas": "helium",
+    "seed": 1,
+    "method": "ssd_fixedH",
+    "vrms": 0.9527153372764587,
+    "walltime": 1.2661020755767822,
+    "sigma_E": 0.0
+  },
+  {
+    "gas": "helium",
+    "seed": 1,
+    "method": "irf_only",
+    "vrms": 0.23427048325538635,
+    "walltime": 1.4574036598205566,
+    "sigma_E": 0.32179462909698486
+  },
+  {
+    "gas": "helium",
+    "seed": 1,
+    "method": "irf+dipole",
+    "vrms": 0.18842492997646332,
+    "walltime": 1.668828010559082,
+    "sigma_E": 0.3189380466938019
+  },
+  {
+    "gas": "helium",
+    "seed": 2,
+    "method": "ssd_fixedH",
+    "vrms": 0.9527153372764587,
+    "walltime": 1.2905123233795166,
+    "sigma_E": 0.0
+  },
+  {
+    "gas": "helium",
+    "seed": 2,
+    "method": "irf_only",
+    "vrms": 0.23427525162696838,
+    "walltime": 1.365652084350586,
+    "sigma_E": 0.3217926025390625
+  },
+  {
+    "gas": "helium",
+    "seed": 2,
+    "method": "irf+dipole",
+    "vrms": 0.18856215476989746,
+    "walltime": 1.696317195892334,
+    "sigma_E": 0.31896743178367615
+  }
+]
